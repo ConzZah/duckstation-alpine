@@ -22,8 +22,8 @@ by using the reserved context field’s native byte-pointer type.
 
 **i have spend DAYS getting this to work as intended, and all of the code in this repo, (except for the patches), is hand-written.**
 
-** my stance on AI didn't change, i do not like it, but it can be helpful when debugging.**
+**my stance on AI didn't change, i do not like it, but it can be helpful when debugging.**
 
-** keep in mind: it is not about AI itself, but about who uses it, and what their intentions are.**
+**keep in mind: it is not about AI itself, but about who uses it, and what their intentions are.**
 
 **Cheers, ConzZah.**
